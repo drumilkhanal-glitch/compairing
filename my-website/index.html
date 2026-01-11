@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Player Comparison</title>
+    <link rel="stylesheet" href="system.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>⚽ Football Player Comparison</h1>
+        <p>Compare stats, net worth, goals, and more of football legends and stars!</p>
+    </header>
+
+    <main>
+        <section class="player-select">
+            <div>
+                <label for="player1">Select Player 1:</label>
+                <select id="player1">
+                    <option value="">-- Select Player 1 --</option>
+                </select>
+            </div>
+            <div>
+                <label for="player2">Select Player 2:</label>
+                <select id="player2">
+                    <option value="">-- Select Player 2 --</option>
+                </select>
+            </div>
+            <button id="compareBtn">Compare Players</button>
+        </section>
+
+        <section class="comparison">
+            <div id="player1-card" class="player-card"></div>
+            <div id="player2-card" class="player-card"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Football Player Stats Comparison © 2026</p>
+    </footer>
+</body>
+</html>
